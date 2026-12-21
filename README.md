@@ -30,5 +30,5 @@ Let's play a game. Load the game engine from https://raw.githubusercontent.com/m
 
 ## Tips
 
-- At any time you can type `/status`, `/inventory`, `/map`, `/journal`, `/save` or `/help`. They don't use up a turn.
+- At any time you can send one of these words on its own: `status`, `inventory`, `map`, `journal`, `save` or `help`. They don't use up a turn.
 - If the AI says it can't open the links, turn on web search or browsing in that chat and send the prompt again.

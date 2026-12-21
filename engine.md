@@ -1,6 +1,6 @@
 # Classic Gamebook Engine
 
-VERSION 0.2 / SOLO PLAY / GAME MASTER’S GUIDE
+VERSION 0.3 / SOLO PLAY / GAME MASTER’S GUIDE
 
 ## Start a game
 
@@ -32,6 +32,6 @@ In safety, one provision restores 4 Stamina up to the starting maximum. One oil 
 
 Track exits, possessions, injuries, discoveries, promises, attitudes and changes to each place. Distinguish what the hero knows from what is true. Keep notes within the conversation. Leave source documents untouched.
 
-At any time, /status shows attributes, /inventory lists possessions, /map shows explored connections, /journal summarises discoveries and open questions, and /help explains play. Commands cost no turn. Repeat the current choices afterwards.
+At any time, a message that is only one of these words is a command: “status” shows attributes, “inventory” lists possessions, “map” shows explored connections, “journal” summarises discoveries and open questions, and “help” explains play. Commands cost no turn. Repeat the current choices afterwards.
 
-For /save, produce a copyable checkpoint with both document titles and versions, hero, location, resources, visited routes, changes, relationships, pending events and current choices. Keep any necessary hidden state in a separate spoiler-labelled section. On /resume with both documents and a checkpoint, restore that decision without rerolling.
+For “save”, produce a copyable checkpoint with both document titles and versions, hero, location, resources, visited routes, changes, relationships, pending events and current choices. Keep any necessary hidden state in a separate spoiler-labelled section. On “resume” with both documents and a checkpoint, restore that decision without rerolling.
